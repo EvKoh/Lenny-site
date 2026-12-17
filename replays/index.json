@@ -1,0 +1,42 @@
+[
+ {
+  "id": "vol-amxrizorb10",
+  "title": "Vol aggravé · Durand",
+  "caseId": "vol",
+  "date": "2026-12-17T12:18:32.087Z",
+  "seconds": 464,
+  "events": 52
+ },
+ {
+  "id": "accident-amxrizori11",
+  "title": "Blessures involontaires · Garnier",
+  "caseId": "accident",
+  "date": "2026-12-17T12:18:32.094Z",
+  "seconds": 467,
+  "events": 52
+ },
+ {
+  "id": "violences-amxrizorj12",
+  "title": "Violences · Lambert",
+  "caseId": "violences",
+  "date": "2026-12-17T12:18:32.095Z",
+  "seconds": 444,
+  "events": 52
+ },
+ {
+  "id": "escroquerie-amxrizorj13",
+  "title": "Escroquerie · Vasseur",
+  "caseId": "escroquerie",
+  "date": "2026-12-17T12:18:32.095Z",
+  "seconds": 461,
+  "events": 52
+ },
+ {
+  "id": "abus-amxrizork14",
+  "title": "Abus de confiance · Perret",
+  "caseId": "abus",
+  "date": "2026-12-17T12:18:32.096Z",
+  "seconds": 452,
+  "events": 52
+ }
+]
